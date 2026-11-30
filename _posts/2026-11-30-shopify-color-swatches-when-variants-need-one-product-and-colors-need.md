@@ -2,7 +2,7 @@
 layout: post
 title: "Shopify Color Swatches: When Variants Need One Product and Colors Need Their Own"
 description: "Choose Shopify variants or linked products for color swatches with a practical source-of-truth test, data model, and launch checklist."
-date: 2026-11-30 20:26:14 +0000
+date: 2026-11-30 20:32:58 +0000
 categories: [ecommerce]
 tags: [shopify, product-variants, color-swatches, ecommerce]
 canonical_url: ""
@@ -13,7 +13,7 @@ image: "/assets/img/posts/2026-11-30-shopify-color-swatches-when-variants-need-o
 
 If your Shopify color swatches sometimes land on the wrong PDP, show unavailable choices, or make your collection grid feel inconsistent, the fix is usually upstream: decide whether a color is a variant of one sellable product or a separate product with its own record. Use variants when color shares the same product facts; use linked products when color needs its own URL, merchandising, or content.
 
-That sounds obvious until a catalog grows. Shopify variants represent combinations of a product’s options, such as size and color, while each variant can carry its own inventory. That makes them a great fit for a hoodie that is materially the same in teal, charcoal, and cream. But a seasonal colorway with a distinct title, photography, price story, or merchandising slot is often better treated as its own product and linked at the storefront. [Shopify’s variant documentation](https://help.shopify.com/en/manual/products/variants) is the useful baseline here: start with the data model, not the swatch styling.
+That sounds obvious until a catalog grows. A hoodie that is materially the same in teal, charcoal, and cream is usually one product with color variants. But a seasonal colorway with a distinct title, photography, price story, or merchandising slot is often better treated as its own product and linked at the storefront. Start with the data model, not the swatch styling.
 
 [Supra Swatch Colors](https://apps.shopify.com/swatch-colors-ultimator) supports both paths: it can render variant colors as swatches and link separate products as swatches, including on product and collection pages. I would set the model first, then use the app to present it consistently.
 
