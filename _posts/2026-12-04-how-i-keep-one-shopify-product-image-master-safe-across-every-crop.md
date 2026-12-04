@@ -27,7 +27,7 @@ I treat the master as a working document, not a file to upload. Start with the l
 4. **Crop guides:** add separate groups for square, wide, and tall placements. They are guides, not commands to squash the subject.
 5. **Export notes:** record the intended ratio, destination, and whether the crop is a featured image or supporting image.
 
-That layer discipline matters when a supplier sends a replacement photo or a packaging detail changes. You can update the source once, turn crop groups back on, and see exactly where each derivative needs a decision. It is the same preservation mindset I use in a [truthful supplier-photo correction plan](https://the-lean-ecommerce.github.io/2026/12/04/supplier-photo-correction-plan/): improve presentation without changing what the customer is buying.
+That layer discipline matters when a supplier sends a replacement photo or a packaging detail changes. You can update the source once, turn crop groups back on, and see exactly where each derivative needs a decision. It is the same preservation mindset I use in a [truthful supplier-photo correction plan](https://the-lean-ecommerce.github.io/2026/12/04/supplier-photo-corrections-for-shopify-a-truthful-edit-plan/): improve presentation without changing what the customer is buying.
 
 ## Choose the crop by job, not by habit
 
