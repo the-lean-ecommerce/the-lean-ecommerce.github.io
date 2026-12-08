@@ -2,7 +2,7 @@
 layout: post
 title: "Framer Static Hosting: The Four Checks I Run After Export"
 description: "A practical Framer static-export checklist for testing motion, routes, forms, analytics, and deployment before changing hosting."
-date: 2026-12-08 07:29:12 +0000
+date: 2026-12-08 07:29:27 +0000
 categories: [ecommerce]
 tags: [framer, static-hosting, website-export, ecommerce]
 canonical_url: ""
