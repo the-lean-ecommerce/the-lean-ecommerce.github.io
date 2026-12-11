@@ -21,7 +21,7 @@ This is not an argument for polishing every picture to death. It is a way to cor
 
 Before touching pixels, I add one sentence to the image task: **what may change, and what must remain factual?** For a white-background marketplace image, that might be: "Remove the table only; preserve the bottle shape, label, cap color, shadow direction, and included accessories."
 
-That sentence stops a common failure mode: correcting a presentation problem and quietly changing the product. The line is especially useful if another person takes the next edit. I used the same idea when I mapped a [truthful supplier-photo correction plan](https://the-lean-ecommerce.github.io/2026/12/04/supplier-photo-corrections-truthful-edit-plan/): the edit has a purpose, a limit, and a check.
+That sentence stops a common failure mode: correcting a presentation problem and quietly changing the product. The line is especially useful if another person takes the next edit. I used the same idea when I mapped a [truthful supplier-photo correction plan](https://the-lean-ecommerce.github.io/2026/12/04/supplier-photo-corrections-for-shopify-a-truthful-edit-plan/): the edit has a purpose, a limit, and a check.
 
 Here is my lightweight decision card:
 
