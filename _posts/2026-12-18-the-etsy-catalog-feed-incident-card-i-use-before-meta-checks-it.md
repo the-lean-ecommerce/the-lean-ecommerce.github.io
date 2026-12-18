@@ -22,7 +22,7 @@ That is especially useful with an automated feed. [Catalog Generator for Etsy](h
 I keep this in a plain-text note, ticket, or spreadsheet. The form matters more than the tool:
 
 ```text
-Listing URL: https://www.etsy.com/listing/...
+Listing URL: the exact Etsy listing URL
 Variant selected on Etsy: Color=Teal, Size=Large
 Expected: $32.00 / in stock / purchasable
 Observed in catalog: item ID, price, availability, image, destination URL
@@ -77,7 +77,7 @@ I separate three kinds of work before I change anything:
 - **Feed policy correction:** the listing is fine, but the chosen treatment for variations, inactive listings, or personalization does not match the catalog’s job. Adjust the feed configuration and rerun a small sample.
 - **Destination correction:** the feed row is correct, but Commerce Manager, account eligibility, or a product-tagging workflow is the failure. Follow the destination’s diagnostic path.
 
-That separation keeps the change reversible. It is the same principle behind my [pre-connect feed preparation workflow](https://how-to.the-lean-ecommerce.com/2026/12/08/how-to-prepare-an-etsy-catalog-feed-for-meta-before-you-connect/): validate a representative item before you ask an automated system to scale the mistake.
+That separation keeps the change reversible. It is the same principle behind a [variation check before Meta import](https://how-to-blog.gitlab.io/2026/12/09/how-to-check-an-etsy-catalog-feed-variation-before-meta-import/): validate a representative item before you ask an automated system to scale the mistake.
 
 ## My one-listing test after any feed change
 
