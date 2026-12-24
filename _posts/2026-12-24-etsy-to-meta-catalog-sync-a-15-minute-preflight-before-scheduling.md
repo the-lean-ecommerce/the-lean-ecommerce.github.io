@@ -2,7 +2,7 @@
 layout: post
 title: "Etsy-to-Meta Catalog Sync: A 15-Minute Preflight Before Scheduling"
 description: "Use this 15-minute preflight to verify Etsy catalog data, domain ownership, and Meta feed behavior before scheduling a sync."
-date: 2026-12-24 03:29:09 +0000
+date: 2026-12-24 03:29:37 +0000
 categories: [ecommerce]
 tags: [etsy, meta, catalog, product-feed, ecommerce-operations]
 canonical_url: ""
@@ -61,7 +61,7 @@ That separation saves time. If the feed cannot be fetched, troubleshoot the feed
 
 ### 4. Make the first pull observable
 
-Run one import before enabling a recurring schedule. In Commerce Manager, record the timestamp, the feed name, the item count, and the number of warnings or rejected items. Then choose a schedule that follows your source updates. Meta’s [catalog troubleshooting guidance](https://co-fr.facebook.com/business/shopping/blog/Catalog-tips-troubleshooting-%26-FAQs) gives the same operational rule: schedule the fetch after the hosted file normally changes, not before it.
+Run one import before enabling a recurring schedule. In Commerce Manager, record the timestamp, the feed name, the item count, and the number of warnings or rejected items. Then choose a schedule that follows your source updates. Meta’s [developer documentation](https://developers.facebook.com/docs/commerce-platform/catalog/digital_goods_covid/) describes scheduled feeds as hourly, daily, or weekly; pick the cadence only after you know when the source is ready.
 
 My simple receipt looks like this:
 
