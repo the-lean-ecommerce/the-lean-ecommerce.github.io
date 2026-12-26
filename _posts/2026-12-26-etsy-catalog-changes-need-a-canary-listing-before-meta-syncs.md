@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-12-26-etsy-catalog-changes-need-a-canary-listing-before-meta-syncs/cover-9db4e1876821.webp"
 ---
 
-# Etsy Catalog Changes Need a Canary Listing Before Meta Syncs
-
 When I need to change a live Etsy listing that feeds a Meta catalog, I do not start by editing the whole collection. I make one intentionally boring change on one controlled listing, wait for the feed refresh, and compare the source to the catalog. That canary listing turns a vague sync promise into a small, reversible release.
 
 This matters because the catalog is what powers the product information people encounter in a Facebook or Instagram shop. Meta recommends fixing item data at the source that uploaded it; for a feed, that means checking the feed’s latest item data and then correcting the originating platform. [Catalog Generator for Etsy](https://catalog-generator.webyze.com/) provides a feed URL from an Etsy connection, including variation-aware rows, so the useful operational question is not merely *did the feed run?* It is: *did the exact change I intended arrive as the exact catalog result I expect?*
